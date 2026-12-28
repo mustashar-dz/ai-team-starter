@@ -1,0 +1,11 @@
+{
+  "name": "ai-team-starter",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A small team of Claude Code agents for a small company",
+  "type": "module",
+  "scripts": { "test": "node --test scripts/check.test.mjs", "check": "node scripts/check.mjs" },
+  "repository": "github:mustashar-dz/ai-team-starter",
+  "author": "Mustashar (https://mustashar.org)",
+  "license": "MIT"
+}
